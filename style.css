@@ -1,0 +1,21 @@
+body {
+  background-color: #352222;
+  font-family: Cambria;
+  text-align: center;
+}
+
+header {
+  margin-top: 40px;
+  color: rgb(223, 214, 214);
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50vh;
+}
+
+footer {
+  margin-top: 30px;
+}
